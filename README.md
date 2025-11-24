@@ -1,4 +1,4 @@
-## Hi there<!--
+## Hi there!
 # 💫 About Me:
 I’m Bhargav Vykunta, a Junior AWS DevOps Engineer passionate about automation, cloud infrastructure, and building scalable CI/CD pipelines.<br><br>🔭 I’m currently working on building CI/CD pipelines, containerized deployments, and AWS-based automation projects.<br><br>🤝 I’m looking to collaborate on DevOps, Cloud, Automation, and container orchestration projects (Docker, Kubernetes, EKS).<br><br>🆘 I’m looking for help with advanced Kubernetes networking and large-scale infrastructure optimization.<br><br>🌱 I’m currently learning EKS, GitOps (ArgoCD), and scalable cloud architecture.<br><br>💬 Ask me about Jenkins pipelines, Docker, Terraform, AWS infrastructure, SonarQube, Trivy, and DevOps best practices.<br><br>⚡ Fun fact: I love automating anything repetitive—even small tasks—because every second counts in DevOps!
 
